@@ -60,8 +60,8 @@ This three-phase AI system integrates:
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/ai-ehr-imaging-system.git
-cd ai-ehr-imaging-system
+git clone https://github.com/GokhulaPrasath/Infosys_AI-Enhanced-EHR-Imaging-Documentation-System.git
+cd Infosys_AI-Enhanced-EHR-Imaging-Documentation-System
 
 # Install dependencies
 pip install -r requirements.txt
@@ -88,7 +88,7 @@ report = engine.generate_diagnostic_report(patient_data)
 
 ### Streamlit Dashboard
 ```bash
-streamlit run app/dashboard.py
+streamlit run app.py
 ```
 
 ## 🔗 API Integration
